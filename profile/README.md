@@ -15,10 +15,12 @@
 | Work | Activity | Time | Target / Day |
 |-------|------------|------|--------------|
 | Work 1 | Social Sites Engagement | 15 mins | Manager Audit |
-| Work 3 | Postify Work | 1 hrs | 30 Posts/Day [ LIMIT 3 post per site]  |
-| Work 4 | Blogging at Internal Websites | 1 hr | 10 Posts/Day [ LIMIT 1 post per site]  |
-| Work 5 | Forum Work | 30 mins | 10 Posts/Day |
-| Work 6 | Site Promotion Campaingn | 3.5 hr | 1 Url/day - Assigned websites with Link + 45 External sites of freepostfinder without Link |
+| Work 2 | Postify Work | 1 hrs | 30 Posts/Day [ LIMIT 3 post per site]  |
+| Work 3 | Blogging at Internal Websites | 1 hr | 10 Posts/Day [ LIMIT 1 post per site]  |
+| Work 4 | Forum Work | 30 mins | 10 QA/Day |
+| Work 5 | Site Promotion Campaingn | 5 hr | 1 Url/day in Campaign - Post at 45 External sites of freepostfinder without Link + Find More. |
+| Work 6 | Lets become Social managers | TBD | TBD by Raj |
+
 
 EXTERNAL SITES - https://freepostfinder.com/platforms?sort=name_asc&per_page=25&verification_status=human_reviewed&risk_level=&moderation_strictness=&free_public_posting_status=&registration_required=
 
